@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Release 加速下载",
+  "version": "1.0.0",
+  "description": "在 GitHub Release 页面通过 ghproxy 代理加速下载文件",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*/releases*",
+        "http://github.com/*/*/releases*"
+      ],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
