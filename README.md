@@ -107,4 +107,4 @@ var GHPROXY_BASE = 'https://gh-proxy.org/';
 
 ## 许可
 
-MIT License
+[MITNC-1.0](LICENSE)
