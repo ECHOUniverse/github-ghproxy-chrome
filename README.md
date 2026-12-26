@@ -1,5 +1,7 @@
 # GitHub Release 加速下载
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 一个轻量级 Chrome 扩展，在 GitHub Release 页面自动为所有下载链接添加 **ghproxy 代理加速**，解决国内下载 GitHub 文件速度慢的问题。
 
 ## 效果预览
@@ -107,4 +109,4 @@ var GHPROXY_BASE = 'https://gh-proxy.org/';
 
 ## 许可
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)
