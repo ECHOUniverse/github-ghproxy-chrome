@@ -6,7 +6,7 @@
 
 ## 效果预览
 
-访问任意 GitHub Release 页面（如 `https://github.com/ECHOUniverse/BearTodoMenuBar/releases`），每个 Assets 和正文中的下载链接旁会自动出现 **⚡加速** 按钮：
+访问任意 GitHub Release 页面（如 `https://github.com/ekolyn/BearTodoMenuBar/releases`），每个 Assets 和正文中的下载链接旁会自动出现 **⚡加速** 按钮：
 
 ```
 ┌──────────────────────────────────────────────────────┐
